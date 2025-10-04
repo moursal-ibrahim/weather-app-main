@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Weather app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+        <div class="topbar">
+          <div class="logo">
+            <img src="assets/images/logo.svg" alt="">
+          </div>
+          <div class="toggle">
+            <div class="unitsDropdown">
+               <button class="unitsToggle">
+                            <svg class="iconUnits" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M14.125 7.406c.031.407.031.813 0 1.188l1 .594a.74.74 0 0 1 .344.843c-.344 1.313-1.063 2.5-2 3.469-.25.219-.625.281-.906.125l-1-.594c-.25.188-.72.469-1.032.594v1.156a.733.733 0 0 1-.562.719A7.765 7.765 0 0 1 6 15.5c-.313-.063-.563-.406-.563-.719v-1.156a5.54 5.54 0 0 1-1.03-.594l-1 .594c-.282.156-.657.094-.907-.125-.938-.969-1.656-2.156-2-3.469a.74.74 0 0 1 .344-.844l1-.593c-.032-.156-.032-.406-.032-.594 0-.156 0-.406.032-.594l-1-.562A.74.74 0 0 1 .5 6c.344-1.313 1.063-2.5 2-3.469.25-.219.625-.281.906-.125l1 .594c.25-.188.719-.469 1.032-.594V1.25c0-.344.218-.625.562-.719a7.766 7.766 0 0 1 3.969 0c.312.063.562.406.562.719v1.156c.313.125.781.406 1.031.594l1-.594c.282-.156.657-.094.907.125.937.969 1.656 2.156 2 3.469a.74.74 0 0 1-.344.844l-1 .562Zm-1.656 2c.25-1.312.25-1.469 0-2.781l1.375-.781c-.188-.563-.688-1.375-1.063-1.813l-1.375.782c-.969-.844-1.125-.938-2.375-1.375V1.843C8.75 1.812 8.281 1.75 8 1.75c-.313 0-.781.063-1.063.094v1.593c-1.25.438-1.375.532-2.375 1.376L3.188 4.03c-.468.532-.812 1.157-1.062 1.813l1.375.781c-.25 1.313-.25 1.469 0 2.781l-1.375.781c.188.563.688 1.376 1.063 1.813l1.374-.781c.97.844 1.125.937 2.375 1.375v1.594c.282.03.75.093 1.063.093.281 0 .75-.062 1.031-.094v-1.593c1.25-.438 1.375-.531 2.375-1.375l1.375.781c.375-.438.875-1.25 1.063-1.813l-1.375-.78ZM8 5c1.625 0 3 1.375 3 3 0 1.656-1.375 3-3 3a3 3 0 0 1-3-3c0-1.625 1.344-3 3-3Zm0 4.5A1.5 1.5 0 0 0 9.5 8c0-.813-.688-1.5-1.5-1.5A1.5 1.5 0 0 0 6.5 8c0 .844.656 1.5 1.5 1.5Z"/>
+            </svg>
+            <h5>Units</h5>
+              <svg class="dropDownIcon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M6.309 7.484 1.105 2.316c-.175-.14-.175-.421 0-.597l.704-.668a.405.405 0 0 1 .597 0l4.219 4.148 4.184-4.148c.175-.176.457-.176.597 0l.703.668c.176.176.176.457 0 .597L6.906 7.484a.405.405 0 0 1-.597 0Z"/>
+            </svg>
+               </button>
+               <div class="unitsMenu">
+                   <div class="unitsItem">Switch to Imperial</div>
+                   <div class="unitsSection">Temperature</div>
+                   <div class="unitsItem selected">Celsius (°C)</div>
+                   <div class="unitsItem">Fahrenheit (°F)</div>
+                   <div class="unitsSection">Wind Speed</div>
+                   <div class="unitsItem selected">km/h</div>
+                   <div class="unitsItem">mph</div>
+                   <div class="unitsSection">Precipitation</div>
+                   <div class="unitsItem selected">Millimeters (mm)</div>
+                 <div class="unitsItem">Inches (in)</div>
+               </div>
+          </div>
+        </div>
+      
+    </div>
+      <header>
+        <div class="home">
+          <h1 class="homeTitle"> How's the sky looking today?</h1>
+          <div class="searchSection">
+            <div class="SearcheIcon">
+            <img src="assets/images/icon-search.svg" alt="">
+            <input type="text" placeholder="Search for a place ..." class="searchInput">
+            </div>
+            <button class="searchbtn">Search</button>
+          </div>
+        </div>
+      </header>
+    
+      <!---- left side start here -->
+
+    <section class="weatherPages">
+        <div class="left">
+          <div class="Imgbg">
+            <div class="leftContent">
+            <div class="CityDate">
+              <h2 class="cityName">Berlin, <span class="countryName">German</span></h2> 
+              <p class="date">Monday, 23 Feb 2024</p>
+            </div>
+            <div class="weatherIcon">
+              <img src="assets/images/icon-sunny.webp" class="iconSunny" alt="">
+              <h1 class="temp">20°C</h1>
+          </div>
+        </div>
+          </div>
+          <div class="weatherStatus">
+            <div class="cardsRow">
+                <div class="card">
+                  <p class="card-feelslike">Feels Like</p>
+                  <h3>18°C</h3>
+                </div>
+                <div class="card">
+                  <p class="card-humidity">Humidity</p>
+                  <h3>46%</h3>
+                </div>
+                <div class="card">
+                  <p class="card-wind">Wind</p>
+                  <h3>14 km/h</h3>
+                </div>
+                <div class="card">
+                  <p class="card-precipitation">Precipitation</p>
+                  <h3>0 mm</h3>
+                </div>
+              </div>
+           </div> 
+
+           <div class="dailyForecast">
+              <h4>Daily forecast</h4>
+              <div class="forecastRow">
+                
+                <div class="forecastCard">
+                  <p>Tue</p>
+                  <img src="assets/images/icon-rain.webp" alt="">
+                  <p>20° / 14°</p>
+                </div>
+                <div class="forecastCard">
+                  <p>Wed</p>
+                  <img src="assets/images/icon-drizzle.webp" alt="">
+                  <p>21° / 15°</p>
+                </div>
+                <div class="forecastCard">
+                  <p>Thu</p>
+                  <img src="assets/images/icon-sunny.webp" alt="">
+                  <p>24° / 14°</p>
+                </div>
+                <div class="forecastCard">
+                  <p>Fri</p>
+                  <img src="assets/images/icon-partly-cloudy.webp" alt="">
+                  <p>25° / 13°</p>
+                </div>
+                <div class="forecastCard">
+                  <p>Sat</p>
+                  <img src="assets/images/icon-storm.webp" alt="">
+                  <p>21° / 15°</p>
+                </div>
+                <div class="forecastCard">
+                  <p>Sun</p>
+                  <img src="assets/images/icon-snow.webp" alt="">
+                  <p>25° / 16°</p>
+                </div>
+                <div class="forecastCard">
+                  <p>Mon</p>
+                  <img src="assets/images/icon-fog.webp" alt="">
+                  <p>25° / 16°</p>
+                </div>
+              </div>
+            </div>
+
+
+        </div>
+
+        <div class="right">
+           <div class="hourlyForecast">
+          <div class="hourlyHeader">
+            <h4>Hourly forecast</h4>
+  <div class="dayDropdown">
+    <button class="dayToggle">
+     <h4 class="currentDay">Tuesday</h4> 
+      <svg class="dropDownIcon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+        <path d="M6.309 7.484 1.105 2.316c-.175-.14-.175-.421 0-.597l.704-.668a.405.405 0 0 1 .597 0l4.219 4.148 4.184-4.148c.175-.176.457-.176.597 0l.703.668c.176.176.176.457 0 .597L6.906 7.484a.405.405 0 0 1-.597 0Z"/>
+      </svg>
+    </button>
+           <div class="dayMenu">
+             <div class="dayItem selected">Tuesday</div>
+             <div class="dayItem">Wednesday</div>
+             <div class="dayItem">Thursday</div>
+             <div class="dayItem">Friday</div>
+             <div class="dayItem">Saturday</div>
+             <div class="dayItem">Sunday</div>
+             <div class="dayItem">Monday</div>
+           </div>
+  </div>
+          </div>
+    <div class="hourlyList">
+      <div class="hourlyCard">
+        <img src="assets/images/icon-rain.webp" alt="">
+        <span>3 PM</span>
+        <span class="hourTemp">20°</span>
+      </div>
+      <div class="hourlyCard">
+        <img src="assets/images/icon-drizzle.webp" alt="">
+        <span>4 PM</span>
+        <span class="hourTemp">20°</span>
+      </div>
+      <div class="hourlyCard">
+        <img src="assets/images/icon-sunny.webp" alt="">
+        <span>5 PM</span>
+        <span class="hourTemp">20°</span>
+      </div>
+      <div class="hourlyCard">
+        <img src="assets/images/icon-overcast.webp" alt="">
+        <span>6 PM</span>
+        <span class="hourTemp">18°</span>
+      </div>
+      <div class="hourlyCard">
+        <img src="assets/images/icon-partly-cloudy.webp" alt="">
+        <span>7 PM</span>
+        <span class="hourTemp">18°</span>
+      </div>
+      <div class="hourlyCard">
+        <img src="assets/images/icon-storm.webp" alt="">
+        <span>8 PM</span>
+        <span class="hourTemp">17°</span>
+      </div>
+      <div class="hourlyCard">
+        <img src="assets/images/icon-snow.webp" alt="">
+        <span>9 PM</span>
+        <span class="hourTemp">17°</span>
+      </div>
+      <div class="hourlyCard">
+        <img src="assets/images/icon-fog.webp" alt="">
+        <span>10 PM</span>
+        <span class="hourTemp">17°</span>
+      </div>
+    </div>
+  </div>
+</div>
+        <div class="NoFound">
+            <p> No search result found ! </p>
+          </div>
+        
+              <div class="searchDropdown" style="display:none;">
+  <!-- Suggestions will be added here -->
+</div>
+      </section>
+
+
+      
+
+
+      <div class="ErrorPage">
+        <img src="assets/images/icon-error.svg" class="errorIcon" alt="">
+        <h1>Somethings Went Wrong</h1>
+        <p>we coudn't connect to the server (API error). <br> Please try again few moment  </p>
+        <button class="retryBtn">
+          <img src="assets/images/icon-retry.svg" alt=""> <span>retry</span>
+        </button>
+
+      </div>
+      
+
+</div>
+  </div>
+
+
+<!--
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+  <script src="main.js"></script>
+</body>
+</html>
